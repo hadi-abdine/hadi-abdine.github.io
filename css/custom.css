@@ -1,0 +1,23 @@
+/* Visual polish layered on the Start Bootstrap Resume theme */
+:root{--navy:#14284b;--teal:#0f7c8c;--gold:#c8962e;--ink:#2b2f36;--soft:#f5f8fb}
+body{font-family:"Open Sans",system-ui,sans-serif;color:var(--ink)}
+#sideNav{background:linear-gradient(180deg,var(--navy) 0%,#0b3a53 100%)!important}
+#sideNav .navbar-nav .nav-item .nav-link{letter-spacing:.04em;transition:color .2s,padding-left .2s}
+#sideNav .navbar-nav .nav-item .nav-link:hover,#sideNav .navbar-nav .nav-item .nav-link.active{color:var(--gold)!important;padding-left:.4rem}
+#sideNav .img-profile{border:.35rem solid rgba(255,255,255,.25)!important;box-shadow:0 6px 18px rgba(0,0,0,.35)}
+h1,h2,h3{font-family:"Saira Extra Condensed",sans-serif}
+h1 .text-primary,.text-primary{color:var(--teal)!important}
+h2{position:relative;padding-bottom:.6rem;color:var(--navy)}
+h2::after{content:"";position:absolute;left:0;bottom:0;width:64px;height:4px;border-radius:2px;background:var(--gold)}
+.subheading{color:var(--teal);letter-spacing:.06em}
+section.resume-section{border-bottom:1px solid #e6ebf1}
+section.resume-section:nth-of-type(even){background:var(--soft)}
+.resume-item{background:#fff;border:1px solid #e6ebf1;border-left:4px solid var(--teal);border-radius:10px;padding:1.25rem 1.5rem;box-shadow:0 2px 10px rgba(20,40,75,.06);transition:transform .2s,box-shadow .2s}
+.resume-item:hover{transform:translateY(-2px);box-shadow:0 8px 22px rgba(20,40,75,.12)}
+.resume-date .text-primary{background:rgba(15,124,140,.1);padding:.25rem .7rem;border-radius:999px;font-size:.9rem;white-space:nowrap}
+.fa-ul li{margin-bottom:.9rem}
+a{color:var(--teal)}a:hover{color:var(--gold)}
+a.pill{display:inline-block;margin:.25rem .2rem 0 0;padding:.12rem .7rem;border-radius:999px;background:var(--teal);color:#fff!important;font-size:.82rem;font-weight:600;text-decoration:none;transition:background .2s,transform .2s}
+a.pill:hover{background:var(--gold);transform:translateY(-1px);text-decoration:none}
+.list-social-icons a{transition:transform .2s}.list-social-icons a:hover{transform:translateY(-3px)}
+@media(max-width:991px){.resume-item{padding:1rem}}
